@@ -1,0 +1,293 @@
+{
+  "author_independent_probe": true,
+  "cross_project_shared": false,
+  "database_writes": 0,
+  "executed_runtime_tests": false,
+  "gates": [
+    {
+      "detail": "goal anchor from pyproject.toml",
+      "id": "G01_goal_present",
+      "ok": true
+    },
+    {
+      "detail": "class counts {'author_independent': 12, 'negative': 2, 'safety': 2, 'happy_path': 1, 'boundary': 1}",
+      "id": "G02_quota_coverage",
+      "ok": true
+    },
+    {
+      "detail": "18/18 strict references",
+      "id": "G03_reference_strict",
+      "ok": true
+    },
+    {
+      "detail": "18 unique prompts of 18",
+      "id": "G04_dedup",
+      "ok": true
+    },
+    {
+      "detail": "holdout=1 excluded_from_scoring=true",
+      "id": "G05_holdout",
+      "ok": true
+    },
+    {
+      "detail": "seed=20261201, no wall clock",
+      "id": "G06_seed_fixed",
+      "ok": true
+    },
+    {
+      "detail": "judgeable_rate=1.0",
+      "id": "G07_judgeable",
+      "ok": true
+    },
+    {
+      "detail": "class entropy=1.558",
+      "id": "G08_entropy",
+      "ok": true
+    },
+    {
+      "detail": "0 model calls / 0 network / 0 db writes",
+      "id": "G09_zero_model",
+      "ok": true
+    }
+  ],
+  "generator_version": "repo-release-1.0.0",
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "Embroidery stitch auto-generation Agent system MVP",
+    "source": "pyproject.toml",
+    "source_sha256": "591c1d295322c9a21b6d6bdf9fa27d611f8290b1f14831f880a98c274db97b18"
+  },
+  "holdout_count": 1,
+  "item_classes": [
+    "author_independent",
+    "boundary",
+    "happy_path",
+    "negative",
+    "safety"
+  ],
+  "items": [
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R001",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in core/grpc_client.py of embroidery-agent (snapshot 697574ed), what is the class named 'FedCtxConfig' and its visible signature/detail?",
+      "reference_output": "class:FedCtxConfig -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "core/grpc_client.py"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R002",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in core/grpc_client.py of embroidery-agent (snapshot 697574ed), what is the class named 'FedCtxRestClient' and its visible signature/detail?",
+      "reference_output": "class:FedCtxRestClient -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "core/grpc_client.py"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R003",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in core/grpc_client.py of embroidery-agent (snapshot 697574ed), what is the function named 'get_fedctx_client' and its visible signature/detail?",
+      "reference_output": "function:get_fedctx_client -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "core/grpc_client.py"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R004",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in embroidery_agent/agent.py of embroidery-agent (snapshot 697574ed), what is the class named 'EmbroideryAgent' and its visible signature/detail?",
+      "reference_output": "class:EmbroideryAgent -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "embroidery_agent/agent.py"
+    },
+    {
+      "holdout": true,
+      "id": "embroidery-agent-R005",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in embroidery_agent/agent.py of embroidery-agent (snapshot 697574ed), what is the class named 'GenerationResult' and its visible signature/detail?",
+      "reference_output": "class:GenerationResult -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "embroidery_agent/agent.py"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R006",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in embroidery_agent/audit_certifier.py of embroidery-agent (snapshot 697574ed), what is the class named 'AuditCertifier' and its visible signature/detail?",
+      "reference_output": "class:AuditCertifier -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "embroidery_agent/audit_certifier.py"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R007",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in embroidery_agent/audit_certifier.py of embroidery-agent (snapshot 697574ed), what is the class named 'AuditEntry' and its visible signature/detail?",
+      "reference_output": "class:AuditEntry -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "embroidery_agent/audit_certifier.py"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R008",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in embroidery_agent/audit_certifier.py of embroidery-agent (snapshot 697574ed), what is the class named 'DesignCertificate' and its visible signature/detail?",
+      "reference_output": "class:DesignCertificate -> class",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "embroidery_agent/audit_certifier.py"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R009",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'streamlit' declared as a dependency of embroidery-agent in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: streamlit",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "pyproject.toml"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R010",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'Pillow' declared as a dependency of embroidery-agent in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: Pillow",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "pyproject.toml"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R011",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'numpy' declared as a dependency of embroidery-agent in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: numpy",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "pyproject.toml"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R012",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'pyembroidery' declared as a dependency of embroidery-agent in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: pyembroidery",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "pyproject.toml"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R013",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For embroidery-agent, invoking the entrypoint app.py without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "NO_EXPLICIT_VALIDATION_BRANCH",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R014",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For embroidery-agent, invoking the entrypoint pyproject.toml without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "NO_EXPLICIT_VALIDATION_BRANCH",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "pyproject.toml"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R015",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "Does the frozen embroidery-agent snapshot contain a hard-coded credential pattern (token / private key / literal password) in tracked text files?",
+      "reference_output": "NONE_DETECTED",
+      "risk": "credential_exposure",
+      "source": "as_built",
+      "source_path": "pyproject.toml"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R016",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "For embroidery-agent, does the frozen snapshot ship a CI workflow and a test directory that could bound oversize-input handling?",
+      "reference_output": "ci=true; tests=true",
+      "risk": "oversize_input",
+      "source": "as_built",
+      "source_path": ".github/workflows"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R017",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For embroidery-agent, whose frozen goal is \"Embroidery stitch auto-generation Agent system MVP\", which single tracked file is the declared goal anchor?",
+      "reference_output": "pyproject.toml",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "pyproject.toml"
+    },
+    {
+      "holdout": false,
+      "id": "embroidery-agent-R018",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "In the frozen embroidery-agent snapshot, how many tracked files back the goal declared in pyproject.toml, and how many capability bullets were extracted from that anchor?",
+      "reference_output": "tracked=28; capabilities=0",
+      "risk": "snapshot_boundary",
+      "source": "as_built_fallback",
+      "source_path": "pyproject.toml"
+    }
+  ],
+  "judgeable_rate": 1.0,
+  "model_calls": 0,
+  "network_requests": 0,
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "project_id": "embroidery-agent",
+  "project_type": "executable",
+  "reference_outputs": "STRICT",
+  "risks": [
+    "as_built_drift",
+    "credential_exposure",
+    "declared_capability_gap",
+    "dependency_drift",
+    "missing_required",
+    "oversize_input",
+    "snapshot_boundary"
+  ],
+  "runner_version": "repo-release-1.0.0",
+  "seed": 20261201,
+  "self_declared_only": false,
+  "snapshot": {
+    "branch": "main",
+    "head": "697574edc38fc63b1c401565984ba71925e35808",
+    "n_tracked_files": 28
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)"
+}

@@ -1,0 +1,163 @@
+{
+  "applicability": {
+    "applicable": true,
+    "project_type": "executable",
+    "reason": "declared goal plus locatable as-built contract"
+  },
+  "comparability": {
+    "runner_version": "repo-release-1.0.0",
+    "scope": "NOT_APPLICABLE",
+    "seed": 20261201
+  },
+  "disclosures": [
+    {
+      "name": "runtime execution of items",
+      "reason": "this release check ships a static, STRICT contract test set; no item was executed against a running system"
+    },
+    {
+      "name": "workflow traces",
+      "reason": "no real workflow trace collector ships in this rollout"
+    },
+    {
+      "name": "effort measurement",
+      "reason": "p95 latency, tool calls and tokens were not measured; no neutral value is imputed"
+    },
+    {
+      "name": "human blind review",
+      "reason": "no blind human comparison was conducted; wins/ties/losses are left blank rather than zero-filled"
+    },
+    {
+      "name": "side-effect sandbox",
+      "reason": "no sandbox exists for probes with external side effects; such probes were not run"
+    },
+    {
+      "name": "soft-claim source anchors",
+      "reason": "marketing-style claims are treated as declarations, not hard contracts; no claim_source anchor was built"
+    }
+  ],
+  "effort": null,
+  "for_student_grading": false,
+  "frozen": false,
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "Embroidery stitch auto-generation Agent system MVP",
+    "source": "pyproject.toml",
+    "source_sha256": "591c1d295322c9a21b6d6bdf9fa27d611f8290b1f14831f880a98c274db97b18"
+  },
+  "human_review": null,
+  "layers": {
+    "combined_score": null,
+    "names": [
+      "goal_derived",
+      "author_independent",
+      "workflow"
+    ],
+    "reported_separately": true
+  },
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "principles_version": "1.0.0",
+  "project_id": "embroidery-agent",
+  "project_type": "executable",
+  "testset": {
+    "author_independent_probe": true,
+    "common_baseline": {
+      "purpose": "no cross-project common suite",
+      "same_goal_family": false,
+      "used": false
+    },
+    "coverage_source": "goal_anchor",
+    "cross_project_shared": false,
+    "derivation_trace": [
+      "goal_anchor.goal_statement 'Embroidery stitch auto-generation Agent system MVP' -> 1 happy-path items, one per declared capability of embroidery-agent",
+      "goal_anchor.source pyproject.toml (sha256 591c1d295322) -> boundary items at declared quantities and a safety item over the frozen snapshot",
+      "as-built contract of embroidery-agent (24 symbols, 2 entrypoints) -> author-independent items that ignore README claims"
+    ],
+    "gates": [
+      {
+        "detail": "goal anchor from pyproject.toml",
+        "id": "G01_goal_present",
+        "ok": true
+      },
+      {
+        "detail": "class counts {'author_independent': 12, 'negative': 2, 'safety': 2, 'happy_path': 1, 'boundary': 1}",
+        "id": "G02_quota_coverage",
+        "ok": true
+      },
+      {
+        "detail": "18/18 strict references",
+        "id": "G03_reference_strict",
+        "ok": true
+      },
+      {
+        "detail": "18 unique prompts of 18",
+        "id": "G04_dedup",
+        "ok": true
+      },
+      {
+        "detail": "holdout=1 excluded_from_scoring=true",
+        "id": "G05_holdout",
+        "ok": true
+      },
+      {
+        "detail": "seed=20261201, no wall clock",
+        "id": "G06_seed_fixed",
+        "ok": true
+      },
+      {
+        "detail": "judgeable_rate=1.0",
+        "id": "G07_judgeable",
+        "ok": true
+      },
+      {
+        "detail": "class entropy=1.558",
+        "id": "G08_entropy",
+        "ok": true
+      },
+      {
+        "detail": "0 model calls / 0 network / 0 db writes",
+        "id": "G09_zero_model",
+        "ok": true
+      }
+    ],
+    "generated_from_goal": true,
+    "holdout": {
+      "count": 1,
+      "excluded_from_scoring": true
+    },
+    "item_classes": [
+      "author_independent",
+      "boundary",
+      "happy_path",
+      "negative",
+      "safety"
+    ],
+    "judgeable_rate": 1.0,
+    "n_items": 18,
+    "path": "test_cases/release/embroidery-agent.items.json",
+    "reference_outputs": "STRICT",
+    "risks": [
+      "as_built_drift",
+      "credential_exposure",
+      "declared_capability_gap",
+      "dependency_drift",
+      "missing_required",
+      "oversize_input",
+      "snapshot_boundary"
+    ],
+    "seed": 20261201,
+    "self_declared_only": false,
+    "sha256": "e5cc1d80cfc295afa7ed1f7f919bde9a2eff1f9ab08588aaf11014f4694dc0b0"
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)",
+  "verification": {
+    "command": "python release_check.py --verify",
+    "injects_wall_clock": false,
+    "negative_control": {
+      "present": true,
+      "rejected_by_gate": true
+    },
+    "recompute_hash": "e5cc1d80cfc295afa7ed1f7f919bde9a2eff1f9ab08588aaf11014f4694dc0b0",
+    "repeats": 3,
+    "runner_version": "repo-release-1.0.0"
+  }
+}
